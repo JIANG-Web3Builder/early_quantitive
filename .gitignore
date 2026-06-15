@@ -1,0 +1,38 @@
+# Data files
+data/
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated images and plot outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.svg
+*.pdf
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Local environments and editor state
+.env
+.venv/
+venv/
+env/
+.vscode/
+
+# Logs
+*.log
